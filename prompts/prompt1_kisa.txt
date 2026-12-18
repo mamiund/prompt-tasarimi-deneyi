@@ -1,0 +1,3 @@
+Aşağıdaki müşteri şikayetini yalnızca şu üç kategoriden biriyle sınıflandır: kargo, ödeme, ürün kalitesi. Sadece kategori adını yaz.
+
+Şikayet: {sikayet}

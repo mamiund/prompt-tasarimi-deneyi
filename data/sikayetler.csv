@@ -1,0 +1,16 @@
+id,metin,gercek_etiket
+1,"Kargom 5 gündür şubede bekliyor, hala dağıtıma çıkarılmadı.",kargo
+2,"Siparişimdeki ürün kırık ve çizik geldi, malzeme kalitesi çok kötü.",ürün kalitesi
+3,"Kartımdan aynı sipariş için iki kez ücret çekilmiş, iade istiyorum.",ödeme
+4,"Kurye beni hiç aramadan evde yok notu düşüp paketi geri götürmüş.",kargo
+5,"Tişörtü ilk yıkamada rengi soldu ve dikişleri söküldü.",ürün kalitesi
+6,"Kapıda ödeme seçtim ama sistemde kredi kartı görünüyor, fatura hatalı.",ödeme
+7,"Paketim yanlış şehre gönderilmiş, takip numarası günlerdir güncellenmiyor.",kargo
+8,"Kulaklığın sağ tarafından hiç ses gelmiyor, çalışmayan ürün yollamışsınız.",ürün kalitesi
+9,"İptal ettiğim siparişin para iadesi 10 gündür hesabıma yatmadı.",ödeme
+10,"Kutu ezilmiş şekilde teslim edildi, teslimat süresi de vaat edilenden uzundu.",kargo
+11,"Fotoğraftaki renkle alakası yok, kumaşı da oldukça ince ve kalitesiz.",ürün kalitesi
+12,"İndirim kodu sepette çalıştı ama ödeme adımında tam fiyat çekildi.",ödeme
+13,"Hızlı teslimat ücreti ödedim ama ürün bir hafta sonra elime ulaştı.",kargo
+14,"Ayakkabının tabanı iki gün giymemle açıldı, yapıştırması çok zayıf.",ürün kalitesi
+15,"Ödeme sayfası sürekli hata veriyor, 3D Secure kodu gelmesine rağmen çekmiyor.",ödeme

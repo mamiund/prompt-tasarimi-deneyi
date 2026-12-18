@@ -1,0 +1,8 @@
+Aşağıdaki müşteri şikayetlerini "kargo", "ödeme" veya "ürün kalitesi" olarak sınıflandır. Sadece etiket adını yaz.
+
+Örnek 1: "Paketim komşuma bırakılmış, bana teslim edilmedi." -> kargo
+Örnek 2: "Siparişi verdim ama kredi kartımdan fazla tutar kesildi." -> ödeme
+Örnek 3: "Aldığım blender ilk çalıştırmada bozuldu." -> ürün kalitesi
+
+Şikayet: {sikayet}
+Cevap:
