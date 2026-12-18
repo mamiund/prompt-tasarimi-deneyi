@@ -1,0 +1,46 @@
+prompt_turu,sikayet_id,gercek_etiket,tahmin,dogru_mu
+kisa_talimat,1,kargo,kargo,True
+kisa_talimat,2,ürün kalitesi,ürün kalitesi,True
+kisa_talimat,3,ödeme,ödeme,True
+kisa_talimat,4,kargo,kargo,True
+kisa_talimat,5,ürün kalitesi,ürün kalitesi,True
+kisa_talimat,6,ödeme,ödeme,True
+kisa_talimat,7,kargo,kargo,True
+kisa_talimat,8,ürün kalitesi,ürün kalitesi,True
+kisa_talimat,9,ödeme,ödeme,True
+kisa_talimat,10,kargo,kargo,True
+kisa_talimat,11,ürün kalitesi,ürün kalitesi,True
+kisa_talimat,12,ödeme,ödeme,True
+kisa_talimat,13,kargo,kargo,True
+kisa_talimat,14,ürün kalitesi,ürün kalitesi,True
+kisa_talimat,15,ödeme,ödeme,True
+rol_kurallar,1,kargo,kargo,True
+rol_kurallar,2,ürün kalitesi,ürün kalitesi,True
+rol_kurallar,3,ödeme,ödeme,True
+rol_kurallar,4,kargo,kargo,True
+rol_kurallar,5,ürün kalitesi,ürün kalitesi,True
+rol_kurallar,6,ödeme,ödeme,True
+rol_kurallar,7,kargo,kargo,True
+rol_kurallar,8,ürün kalitesi,ürün kalitesi,True
+rol_kurallar,9,ödeme,ödeme,True
+rol_kurallar,10,kargo,kargo,True
+rol_kurallar,11,ürün kalitesi,ürün kalitesi,True
+rol_kurallar,12,ödeme,ödeme,True
+rol_kurallar,13,kargo,kargo,True
+rol_kurallar,14,ürün kalitesi,ürün kalitesi,True
+rol_kurallar,15,ödeme,ödeme,True
+ornekli,1,kargo,kargo,True
+ornekli,2,ürün kalitesi,ürün kalitesi,True
+ornekli,3,ödeme,ödeme,True
+ornekli,4,kargo,kargo,True
+ornekli,5,ürün kalitesi,ürün kalitesi,True
+ornekli,6,ödeme,ödeme,True
+ornekli,7,kargo,kargo,True
+ornekli,8,ürün kalitesi,ürün kalitesi,True
+ornekli,9,ödeme,ödeme,True
+ornekli,10,kargo,kargo,True
+ornekli,11,ürün kalitesi,ürün kalitesi,True
+ornekli,12,ödeme,ödeme,True
+ornekli,13,kargo,kargo,True
+ornekli,14,ürün kalitesi,ürün kalitesi,True
+ornekli,15,ödeme,ödeme,True
